@@ -1,0 +1,162 @@
+[
+  {
+    "id": "wedding",
+    "light": "ivory_two_tier_wedding_cake_with_pink_roses.webp",
+    "dark": "dark_studio_ivory_cake_with_pink_roses.webp",
+    "category": "wedding",
+    "sv": "Tårta med rosa rosor",
+    "en": "Cake with pink roses"
+  },
+  {
+    "id": "birthday",
+    "light": "ivory_birthday_cake_with_gold_fans.webp",
+    "dark": "dark_charcoal_cake_with_gold_fans.webp",
+    "category": "birthday",
+    "sv": "Tårta med gulddetaljer",
+    "en": "Cake with gold details"
+  },
+  {
+    "id": "graduation",
+    "light": "graduation_cake_on_warm_ivory_backdrop.webp",
+    "dark": "dark_studio_graduation_cake.webp",
+    "category": "graduation",
+    "sv": "Studenttårta med examenshatt",
+    "en": "Graduation cake with a cap"
+  },
+  {
+    "id": "kids",
+    "light": "mint_cocomelon_rainbow_cake_with_toy_bus.webp",
+    "dark": "dark_studio_rainbow_birthday_cake.webp",
+    "category": "kids",
+    "sv": "Regnbågstårta med leksaksbuss",
+    "en": "Rainbow cake with a toy bus"
+  },
+  {
+    "id": "gallery05",
+    "light": "aqua_hot_air_balloon_cake.webp",
+    "dark": "turquoise_teddy_bear_balloon_cake.webp",
+    "category": "kids",
+    "sv": "Tårta med luftballong",
+    "en": "Hot-air balloon cake"
+  },
+  {
+    "id": "gallery06",
+    "light": "pastel_mint_arsam_car_birthday_cake.webp",
+    "dark": "arsam_toy_car_cake_dark_studio_editorial.webp",
+    "category": "kids",
+    "sv": "Arsam – tårta med leksaksbilar",
+    "en": "Arsam toy-car cake"
+  },
+  {
+    "id": "gallery07",
+    "light": "berry_topped_chocolate_cake_in_ivory_studio.webp",
+    "dark": "chocolate_drip_cake_on_charcoal_backdrop.webp",
+    "category": "chocolate",
+    "sv": "Chokladtårta med bär och drip",
+    "en": "Chocolate drip cake with berries"
+  },
+  {
+    "id": "gallery08",
+    "light": "buttery_vanilla_cake_with_berry_chocolate_crescent.webp",
+    "dark": "berry_chocolate_cake_on_charcoal.webp",
+    "category": "chocolate",
+    "sv": "Tårta med bär och chokladdekor",
+    "en": "Cake with berry and chocolate decoration"
+  },
+  {
+    "id": "gallery09",
+    "light": "rustic_three_tier_lemon_cake.webp",
+    "dark": "charcoal_studio_lemon_cake_with_roses.webp",
+    "category": "wedding",
+    "sv": "Trevåningstårta med citroner och rosor",
+    "en": "Three-tier cake with lemons and roses"
+  },
+  {
+    "id": "gallery10",
+    "light": "royal_blue_graduation_cake.webp",
+    "dark": "cobalt_student_cake_in_dark_studio.webp",
+    "category": "graduation",
+    "sv": "Blå studenttårta",
+    "en": "Blue graduation cake"
+  },
+  {
+    "id": "gallery11",
+    "light": "ivory_cake_with_burgundy_roses.webp",
+    "dark": "dark_rose_cake_with_gold_initials.webp",
+    "category": "birthday",
+    "sv": "Tårta med vinröda rosor",
+    "en": "Cake with burgundy roses"
+  },
+  {
+    "id": "gallery12",
+    "light": "lavender_mermaid_birthday_cake_with_sea_treasures.webp",
+    "dark": "dark_studio_mermaid_birthday_cake.webp",
+    "category": "kids",
+    "sv": "Hana – sjöjungfrutårta",
+    "en": "Hana mermaid cake"
+  },
+  {
+    "id": "gallery13",
+    "light": "dusty_rose_macarons_with_gold_leaf.webp",
+    "dark": "pink_gold_macarons_on_charcoal_stone.webp",
+    "category": "macarons",
+    "sv": "Rosa macarons med gulddetaljer",
+    "en": "Pink macarons with gold details"
+  },
+  {
+    "id": "gallery14",
+    "light": "handmade_two_tier_champagne_ribbon_cake.webp",
+    "dark": "two_tier_buttercream_cake_on_charcoal.webp",
+    "category": "wedding",
+    "sv": "Tvåvåningstårta med banddekor",
+    "en": "Two-tier ribbon cake"
+  },
+  {
+    "id": "gallery15",
+    "light": "ivory_cake_with_cascading_flowers.webp",
+    "dark": "ivory_floral_cake_on_charcoal_stone.webp",
+    "category": "wedding",
+    "sv": "Tårta med gula och blå blommor",
+    "en": "Cake with yellow and blue flowers"
+  },
+  {
+    "id": "gallery16",
+    "light": "ivory_floral_cake_with_gold_initials.webp",
+    "dark": "ivory_floral_cake_on_warm_charcoal.webp",
+    "category": "wedding",
+    "sv": "Tårta med vita blommor och initialer",
+    "en": "Cake with white flowers and initials"
+  },
+  {
+    "id": "gallery17",
+    "light": "two_tier_pink_and_blue_celebration_cake.webp",
+    "dark": "ivory_ribbon_cake_on_charcoal_backdrop.webp",
+    "category": "birthday",
+    "sv": "Tvåvåningstårta i rosa och blått",
+    "en": "Pink and blue two-tier cake"
+  },
+  {
+    "id": "gallery18",
+    "light": "lilly_s_pink_rainbow_first_birthday_cake.webp",
+    "dark": "lilly_s_rainbow_cake_in_dark_studio.webp",
+    "category": "kids",
+    "sv": "Lilly – rosa regnbågstårta",
+    "en": "Lilly pink rainbow cake"
+  },
+  {
+    "id": "gallery19",
+    "light": "tall_ivory_cake_with_gold_cross.webp",
+    "dark": "white_tiered_cake_on_charcoal_stone.webp",
+    "category": "wedding",
+    "sv": "Vit våningstårta med guldkors",
+    "en": "White tiered cake with a gold cross"
+  },
+  {
+    "id": "gallery20",
+    "light": "teal_hedgehog_birthday_cake_portrait.webp",
+    "dark": "blue_birthday_cake_in_dark_studio.webp",
+    "category": "kids",
+    "sv": "Blå figurtårta",
+    "en": "Blue character cake"
+  }
+]

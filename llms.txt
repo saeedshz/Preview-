@@ -1,0 +1,12 @@
+# S&A Cake Patisserie
+
+Cake studio based in Märsta, serving celebrations in the Stockholm area.
+Languages: Swedish and English.
+
+## Pages
+- [About](https://sacake.se/about.html)
+- [Products](https://sacake.se/products.html)
+- [Contact](https://sacake.se/contact.html)
+
+Prices, dates, collection and delivery must be confirmed for each enquiry.
+Order enquiries: order@sacake.se. Business: business@sacake.se.

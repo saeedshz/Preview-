@@ -1,0 +1,14 @@
+S&A CAKE VISUAL POLISH v4
+
+Changes:
+- Header control sizing and removal of blur
+- Responsive header, menu, footer, hero and gallery improvements
+- Focus states, reduced motion, lightbox touch targets
+- Category navigation from homepage to filtered gallery
+- Removed stale comparison text in gallery structured data
+- Order page functionality deliberately unchanged
+
+Local broken references (0):
+
+
+Browser/device tests and live email sending not verified. Back up existing webroot before replacing.
